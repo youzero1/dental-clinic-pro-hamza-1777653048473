@@ -1,0 +1,9 @@
+
+node_modules
+.next
+dist
+build
+.turbo
+.npm-cache
+.cache
+.DS_Store
